@@ -1,0 +1,5 @@
+{
+  "name": "CodeMentor AI",
+  "description": "An intelligent programming assistant specialized in Java and Python. It can explain, debug, optimize, and convert code, providing structured, expert-level guidance.",
+  "requestFramePermissions": []
+}
